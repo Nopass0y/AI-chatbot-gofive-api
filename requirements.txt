@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+openai
+python-dotenv
+openai-agents
+beautifulsoup4
+requests
+qdrant-client
+jupyter
+
+
+
+
